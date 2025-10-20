@@ -1,0 +1,31 @@
+body {
+    font-family: sans-serif;
+    text-align: center;
+    background-image: url(love.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    font-weight: bold;
+}
+
+#content-box {
+    width: 500px;
+    height: 500px;
+    background-color: rgba(39, 2, 247, 0.672);
+    padding: 20px;
+    margin: 0 auto;
+    margin-top: 50px;
+    border-radius: 10px;
+    color: #e0ffff;
+    font-size: 18px;
+}
+
+#calculate {
+    width: 150px;
+    height: 50px;
+    background-color: rgb(12, 204, 12);
+    color: whitesmoke;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
